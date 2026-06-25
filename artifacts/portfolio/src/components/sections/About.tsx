@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Cpu, Globe } from "lucide-react";
+import { Bot, Code2, Globe } from "lucide-react";
 
 export function About() {
   const containerVariants = {
@@ -24,18 +24,18 @@ export function About() {
   const highlights = [
     {
       icon: <Globe className="w-6 h-6 text-primary" />,
-      title: "Web Experiences",
-      desc: "Building highly interactive and responsive web applications.",
+      title: "Full Stack Development",
+      desc: "Building responsive frontends with Vue.js and solid backends with PHP & Laravel.",
     },
     {
       icon: <Code2 className="w-6 h-6 text-primary" />,
       title: "Clean Architecture",
-      desc: "Structuring codebases for maintainability and scale.",
+      desc: "Writing maintainable, well-structured code backed by REST API design principles.",
     },
     {
-      icon: <Cpu className="w-6 h-6 text-primary" />,
-      title: "System Design",
-      desc: "Architecting robust backend services and APIs.",
+      icon: <Bot className="w-6 h-6 text-primary" />,
+      title: "AI-Powered Workflows",
+      desc: "Leveraging prompt engineering and AI tools for rapid prototyping and debugging.",
     },
   ];
 
@@ -53,11 +53,13 @@ export function About() {
             <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">About Me</h2>
             <div className="w-20 h-1 bg-primary rounded-full mb-8" />
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              I am a passionate Full Stack Developer dedicated to building scalable, user-centric 
-              applications. With a strong foundation in modern web technologies, I bridge the gap 
-              between exceptional user interfaces and robust backend systems. I obsess over developer 
-              tools, clean architecture, and contributing to open source. When I'm not writing code, 
-              I'm usually exploring new frameworks or optimizing performance bottlenecks.
+              I'm a motivated B.Sc. IT graduate from Mumbai with a passion for building full stack web
+              applications that are fast, scalable, and genuinely useful. I work across the entire
+              stack — crafting responsive interfaces with Vue.js and Bootstrap on the frontend, and
+              building reliable APIs and data models with PHP, Laravel, and MySQL on the backend.
+              I'm also deeply interested in AI-assisted development workflows, using prompt engineering
+              and AI tools to accelerate prototyping and debugging. I'm actively seeking a Full Stack
+              Developer role where I can grow, contribute, and keep pushing my craft forward.
             </p>
           </motion.div>
 

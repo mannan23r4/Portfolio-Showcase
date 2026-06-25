@@ -24,26 +24,29 @@ export function Projects() {
 
   const projects = [
     {
-      title: "Nexus Analytics",
-      description: "A high-performance real-time analytics dashboard for e-commerce platforms. Processes millions of events with sub-second latency.",
-      tags: ["React", "TypeScript", "Node.js", "ClickHouse", "WebSockets"],
-      github: "#",
+      title: "Gym Social Media Platform",
+      description:
+        "A full-featured social media platform built for gym enthusiasts. Users can create profiles, share workout updates, interact with the community, and track their fitness journey. Built with a responsive Vue.js frontend and a robust Laravel + MySQL backend.",
+      tags: ["Vue.js", "Laravel", "MySQL", "REST API", "Bootstrap"],
+      github: "https://github.com/mannan23r4",
       live: "#",
       color: "from-cyan-500 to-blue-500",
     },
     {
-      title: "Aura CMS",
-      description: "A headless content management system designed for editorial speed and developer flexibility. Features a rich block-based editor.",
-      tags: ["Next.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
-      github: "#",
+      title: "Blockchain Wallet",
+      description:
+        "A Web3 wallet application with secure transaction handling and real-time balance updates. Features scalable backend architecture, database integration, and clean project documentation workflows designed for future extensibility.",
+      tags: ["Web3", "PHP", "MySQL", "REST API", "JavaScript"],
+      github: "https://github.com/mannan23r4",
       live: "#",
       color: "from-indigo-500 to-purple-500",
     },
     {
-      title: "SyncFlow",
-      description: "Automated workflow orchestration tool for microservices. Allows teams to build complex pipelines visually.",
-      tags: ["Vue", "Go", "Redis", "Docker", "Kubernetes"],
-      github: "#",
+      title: "AI-Assisted Web Projects",
+      description:
+        "A collection of websites and prototypes built using AI tools and prompt engineering techniques. Demonstrates rapid prototyping workflows — from concept to deployed product — with AI-powered debugging and code generation at the core.",
+      tags: ["Prompt Engineering", "AI Development", "JavaScript", "HTML5", "CSS3"],
+      github: "https://github.com/mannan23r4",
       live: "#",
       color: "from-teal-400 to-emerald-500",
     },
@@ -72,8 +75,10 @@ export function Projects() {
                 className="group relative rounded-3xl overflow-hidden bg-card border border-card-border hover:border-primary/30 transition-colors"
               >
                 <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br opacity-5 blur-[80px] rounded-full group-hover:opacity-20 transition-opacity duration-500" />
-                <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${project.color} opacity-0 group-hover:opacity-10 blur-[100px] transition-opacity duration-500`} />
-                
+                <div
+                  className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-br ${project.color} opacity-0 group-hover:opacity-10 blur-[100px] transition-opacity duration-500`}
+                />
+
                 <div className="p-8 md:p-10 relative z-10">
                   <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 mb-6">
                     <div>
@@ -85,13 +90,35 @@ export function Projects() {
                       </p>
                     </div>
                     <div className="flex items-center gap-3 shrink-0">
-                      <Button size="icon" variant="outline" asChild className="rounded-full bg-background/50 backdrop-blur hover:bg-primary hover:text-primary-foreground hover:border-primary">
-                        <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
+                      <Button
+                        size="icon"
+                        variant="outline"
+                        asChild
+                        className="rounded-full bg-background/50 backdrop-blur hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                      >
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="GitHub Repository"
+                          data-testid={`link-github-${idx}`}
+                        >
                           <Github className="w-4 h-4" />
                         </a>
                       </Button>
-                      <Button size="icon" variant="outline" asChild className="rounded-full bg-background/50 backdrop-blur hover:bg-primary hover:text-primary-foreground hover:border-primary">
-                        <a href={project.live} target="_blank" rel="noopener noreferrer" aria-label="Live Demo">
+                      <Button
+                        size="icon"
+                        variant="outline"
+                        asChild
+                        className="rounded-full bg-background/50 backdrop-blur hover:bg-primary hover:text-primary-foreground hover:border-primary"
+                      >
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="Live Demo"
+                          data-testid={`link-live-${idx}`}
+                        >
                           <ExternalLink className="w-4 h-4" />
                         </a>
                       </Button>

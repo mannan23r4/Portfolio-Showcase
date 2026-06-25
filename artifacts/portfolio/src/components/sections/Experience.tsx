@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { GraduationCap } from "lucide-react";
 
 export function Experience() {
   const containerVariants = {
@@ -20,35 +21,38 @@ export function Experience() {
     },
   };
 
-  const experiences = [
+  const education = [
     {
-      role: "Senior Full Stack Engineer",
-      company: "Stellar Systems",
-      period: "2021 — Present",
-      description: "Lead architect for core microservices. Mentored junior engineers, migrated legacy monolith to modular services, and improved API response times by 40%.",
+      degree: "B.Sc. in Information Technology",
+      institution: "DRT'S A.E. Kalsekar Degree College, Mumbai",
+      period: "2023 — April 2026",
+      detail: "CGPA: 6.7 / 10",
+      coursework: "DBMS, Web Development, Software Engineering, Computer Networks",
     },
     {
-      role: "Full Stack Developer",
-      company: "Quantum Dynamics",
-      period: "2018 — 2021",
-      description: "Developed highly interactive SPA dashboards using React. Built and maintained RESTful APIs in Node.js serving 10M+ daily requests.",
+      degree: "HSC (Higher Secondary Certificate)",
+      institution: "Queen Mary's High School & Jr. College",
+      period: "2021 — 2023",
+      detail: "Result: 57%",
+      coursework: "",
     },
     {
-      role: "Frontend Engineer",
-      company: "Nova Web Agency",
-      period: "2016 — 2018",
-      description: "Created responsive, pixel-perfect user interfaces for high-profile clients. Collaborated closely with design teams to establish design systems.",
+      degree: "SSC (Secondary School Certificate)",
+      institution: "Queen Mary's High School",
+      period: "Completed 2021",
+      detail: "Result: 87%",
+      coursework: "",
     },
   ];
 
   return (
     <section id="experience" className="py-24 bg-card/30 relative">
       <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-border to-transparent" />
-      
+
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto">
           <div className="mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Experience</h2>
+            <h2 className="text-3xl md:text-4xl font-bold font-display mb-6">Education</h2>
             <div className="w-20 h-1 bg-primary rounded-full mb-8" />
           </div>
 
@@ -59,24 +63,32 @@ export function Experience() {
             viewport={{ once: true, margin: "-100px" }}
             className="space-y-12"
           >
-            {experiences.map((exp, idx) => (
-              <motion.div key={idx} variants={itemVariants} className="relative pl-8 md:pl-0">
+            {education.map((edu, idx) => (
+              <motion.div key={idx} variants={itemVariants} className="relative">
                 <div className="md:grid md:grid-cols-4 md:gap-8 items-start">
                   <div className="mb-4 md:mb-0 md:col-span-1 md:text-right mt-1">
                     <span className="text-sm font-mono text-muted-foreground whitespace-nowrap">
-                      {exp.period}
+                      {edu.period}
                     </span>
                   </div>
-                  
+
                   <div className="md:col-span-3 relative">
-                    <div className="hidden md:block absolute left-[-2rem] top-2 w-3 h-3 rounded-full bg-primary ring-4 ring-background z-10" />
-                    <div className="hidden md:block absolute left-[-1.65rem] top-5 bottom-[-3rem] w-px bg-border -z-10" />
-                    
-                    <h3 className="text-xl font-bold font-display text-foreground">{exp.role}</h3>
-                    <h4 className="text-primary font-medium mb-4">{exp.company}</h4>
-                    <p className="text-muted-foreground leading-relaxed">
-                      {exp.description}
-                    </p>
+                    <div className="hidden md:flex absolute left-[-2rem] top-1.5 w-8 h-8 items-center justify-center rounded-full bg-primary/10 border border-primary/30 z-10">
+                      <GraduationCap className="w-4 h-4 text-primary" />
+                    </div>
+                    {idx < education.length - 1 && (
+                      <div className="hidden md:block absolute left-[-1.1rem] top-9 bottom-[-3rem] w-px bg-border -z-10" />
+                    )}
+
+                    <h3 className="text-xl font-bold font-display text-foreground">{edu.degree}</h3>
+                    <h4 className="text-primary font-medium mb-2">{edu.institution}</h4>
+                    <p className="text-sm font-mono text-foreground/70 mb-2">{edu.detail}</p>
+                    {edu.coursework && (
+                      <p className="text-muted-foreground text-sm leading-relaxed">
+                        <span className="text-foreground/60 font-medium">Relevant Coursework: </span>
+                        {edu.coursework}
+                      </p>
+                    )}
                   </div>
                 </div>
               </motion.div>
